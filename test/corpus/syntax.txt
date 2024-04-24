@@ -1,0 +1,27 @@
+===============================================================================
+Parsing goal
+===============================================================================
+This is a
+multiline _paragraph_
+
+:::
+This is a paragraph inside a div
+:::
+
+```gleam
+let x = 2;
+```
+
+-------------------------------------------------------------------------------
+
+(document
+  (paragraph (emphasis))
+  (div
+    (div_marker)
+    (paragraph)
+    (div_marker))
+  (code_block
+    (code_block_marker)
+    (language)
+    (code)
+    (code_block_marker)))

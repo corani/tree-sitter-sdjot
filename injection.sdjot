@@ -1,0 +1,6 @@
+:::
+Here is some code:
+
+```go
+var x = 33;
+```
