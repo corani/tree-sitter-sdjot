@@ -45,3 +45,13 @@ $ ln -s ~/go/src/github.com/corani/tree-sitter-sdjot/queries ~/.config/nvim/quer
 ```
 
 After restarting Neovim, you should be able to see the syntax highlighting.
+
+## Todo
+
+See if I can use the tree-sitter syntax tree for anything useful besides syntax highlighting. Basic idea is to see if
+tree-sitter can be used as a parser within a compiler, so the same grammar can be used for syntax highlighting and
+parsing.
+
+## References
+
+- Based on [Let's create a tree-sitter grammar](https://www.jonashietala.se/blog/2024/03/19/lets_create_a_tree-sitter_grammar/)
